@@ -1,0 +1,16 @@
+REGLAS DEL PROYECTO (EXPO):
+- Framework: Expo (SDK 51+) con Development Builds (expo-dev-client).
+- Lenguaje: TypeScript (Strict mode).
+- Librerías principales: mathjs, react-native-katex, llama.rn, expo-file-system, react-native-vision-camera.
+- Arquitectura: Modular y limpia.
+- Estado de Memoria: La IA local (LLM) solo se usará para REDACTAR la explicación didáctica y responder dudas. NUNCA para calcular números directamente.
+- Teclado Nativo: Deshabilitado por completo. Usaremos nuestro propio Teclado Matemático.
+- Rendimiento: Liberar memoria RAM de llama.rn inmediatamente después de generar respuestas (context.release()).
+
+
+CONFIGURACIÓN DE VERSIONES (ESTRICTO):
+- Expo SDK: 51.x.x
+- React Native: 0.74.x
+- React: 18.2.0
+- Regla de instalación: NUNCA sugieras 'npm install' para paquetes nativos de React Native/Expo. Usa siempre 'npx expo install' para mantener compatibilidad con SDK 51.
+- No activar New Architecture (Fabric/TurboModules) si causa conflicto con llama.rn o vision-camera.

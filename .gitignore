@@ -33,3 +33,7 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# temporary test scripts and outputs
+test_*
+*_output.txt
